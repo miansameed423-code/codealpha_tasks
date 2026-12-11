@@ -1,13 +1,13 @@
-# CodeAlpha Hangman Game
+# CodeAlpha Basic Chatbot
 
 ## Project overview
-A beginner-friendly, text-based Hangman game made with Python. The program selects one word randomly from a list of five words. The player guesses one letter at a time and can make up to six incorrect guesses.
+A simple rule-based chatbot created using Python. It accepts a message from the user and responds with a predefined reply. The conversation continues until the user types `bye`, `goodbye`, `exit`, or `quit`.
 
 ## Python concepts used
-- `random` module
-- Lists and strings
-- `while` loop and `for` loop
+- Functions
 - `if-elif-else` conditions
+- `while` loop
+- Strings and string methods
 - User input and console output
 
 ## How to run
@@ -15,8 +15,12 @@ A beginner-friendly, text-based Hangman game made with Python. The program selec
 2. Open a terminal in this project folder.
 3. Run: `python main.py`
 
-## How to play
-Enter one alphabet letter each turn. Correct guesses reveal letters in the word. The player wins by revealing the full word before using all six incorrect guesses.
+## Example messages
+- `hello`
+- `how are you`
+- `what is your name`
+- `what can you do`
+- `bye`
 
 ## Files
-- `main.py` — complete game source code.
+- `main.py` — complete chatbot source code.
